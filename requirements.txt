@@ -1,0 +1,12 @@
+mne
+numpy
+scipy
+matplotlib
+pandas
+brian2
+torch
+torchvision
+torchaudio
+norse
+torchmetrics
+tqdm
